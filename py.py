@@ -54,7 +54,8 @@ INF = float("inf")
 
 
 def solve():
-    pass
+    n, k = mi()
+    a = lmi()
 
 
 if __name__ == "__main__":
